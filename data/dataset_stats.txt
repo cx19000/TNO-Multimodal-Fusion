@@ -1,0 +1,53 @@
+Archive: TNO_Image_Fusion_Dataset.zip
+Non-directory archive entries: 579
+Readable BMP/TIF images: 557
+Image extensions: {'.bmp': 538, '.tif': 19}
+Top-level image counts: {'Athena_images': 65, 'DHV_images': 221, 'FEL_images': 148, 'tank': 2, 'Triclobs_images': 121}
+Image mode counts: {'L': 276, 'RGB': 275, 'P': 6}
+Unique resolutions: 33
+Resolution counts (width x height):
+  461x381: 212
+  360x270: 148
+  620x450: 47
+  640x480: 38
+  768x576: 30
+  280x280: 6
+  620x458: 6
+  945x709: 4
+  472x371: 4
+  609x439: 3
+  604x439: 3
+  616x445: 3
+  590x426: 3
+  606x442: 3
+  612x443: 3
+  599x446: 3
+  607x456: 3
+  611x458: 3
+  749x551: 3
+  359x247: 3
+  575x475: 3
+  622x458: 3
+  619x457: 3
+  850x617: 3
+  917x678: 3
+  1250x1050: 3
+  595x328: 2
+  472x354: 2
+  661x480: 2
+  620x460: 2
+  616x456: 1
+  675x450: 1
+  619x464: 1
+Explicit candidate VIS/LWIR pairs: 232
+Same-size candidate pairs: 230
+Static candidate pairs: 52
+Sequence frame pairs: 180
+
+Sequence summaries (filename IDs are not verified timestamps):
+  Duine_sequence: 23 pairs, frames 7400..7422, 360x270, internal gaps=none
+  Fire_sequence_part_1: 28 pairs, frames 2..29, 461x381, internal gaps=none
+  Fire_sequence_part_2: 17 pairs, frames 0..16, 461x381, internal gaps=none
+  Fire_sequence_part_3: 61 pairs, frames 20..80, 461x381, internal gaps=none
+  Nato_camp_sequence: 32 pairs, frames 1800..1831, 360x270, internal gaps=none
+  Tree_sequence: 19 pairs, frames 4900..4918, 360x270, internal gaps=none

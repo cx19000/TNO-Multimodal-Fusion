@@ -1,0 +1,7 @@
+﻿sequence_id,matched_pairs,first_frame,last_frame,missing_internal_frame_ids,resolution,size_consistent
+Duine_sequence,23,7400,7422,,360x270,true
+Fire_sequence_part_1,28,2,29,,461x381,true
+Fire_sequence_part_2,17,0,16,,461x381,true
+Fire_sequence_part_3,61,20,80,,461x381,true
+Nato_camp_sequence,32,1800,1831,,360x270,true
+Tree_sequence,19,4900,4918,,360x270,true
