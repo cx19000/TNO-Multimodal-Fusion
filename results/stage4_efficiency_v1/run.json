@@ -1,0 +1,70 @@
+{
+  "archive_sha256": "7aa2ae534a36d71698a0c88f2cce17fc4b595521959fa4bf053469d817f32190",
+  "index_sha256": "9d9e9cc871aa77c868744f8dd6e6188ce5e8835f92a52e8e44a9283df95d9e84",
+  "pair_ids": [
+    "Triclobs_images__Bosnia",
+    "Triclobs_images__barbed_wire_2",
+    "Triclobs_images__jeep_in_smoke",
+    "Triclobs_images__soldier_behind_smoke",
+    "Triclobs_images__square_with_houses"
+  ],
+  "methods": [
+    "Mean",
+    "Pyramid",
+    "Proposed",
+    "NoReliability"
+  ],
+  "width": 640,
+  "height": 480,
+  "warmup_runs": 20,
+  "measured_runs_per_pair_method": 100,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "clock": "time.perf_counter_ns; per-call wall latency; input decode outside timed region",
+  "checkpoint_config": {
+    "archive_sha256": "7aa2ae534a36d71698a0c88f2cce17fc4b595521959fa4bf053469d817f32190",
+    "index_sha256": "9d9e9cc871aa77c868744f8dd6e6188ce5e8835f92a52e8e44a9283df95d9e84",
+    "pair_ids": [
+      "Triclobs_images__Bosnia",
+      "Triclobs_images__barbed_wire_2",
+      "Triclobs_images__jeep_in_smoke",
+      "Triclobs_images__soldier_behind_smoke",
+      "Triclobs_images__square_with_houses"
+    ],
+    "methods": [
+      "Mean",
+      "Pyramid",
+      "Proposed",
+      "NoReliability"
+    ],
+    "width": 640,
+    "height": 480,
+    "warmup_runs": 20,
+    "measured_runs_per_pair_method": 100,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "clock": "time.perf_counter_ns; per-call wall latency; input decode outside timed region"
+  },
+  "status": "complete",
+  "pair_count": 5,
+  "completed_pair_method_count": 20,
+  "raw_rows": 2000,
+  "summary_rows": 20,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpu_count": 16,
+  "cpu_memory": "not measured; optional",
+  "gpu_memory": "not applicable; CPU implementation",
+  "parameters": "not applicable; no learned model parameters",
+  "flops": "not measured; classical Gaussian/Sobel-style filtering operation count not comparable via neural-network MAC counters",
+  "fps_definition": "1000 / median single-image latency in milliseconds; not batch throughput"
+}

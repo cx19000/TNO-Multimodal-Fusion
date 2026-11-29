@@ -1,0 +1,40 @@
+{
+  "noise_pairs": 50,
+  "noise_rows": 3600,
+  "noise_summary_rows": 1200,
+  "noise_original_rows_reused": 3168,
+  "noise_ambiguous_pairs_rerun": 6,
+  "team_original_pair_ids": [
+    "Triclobs_images__barbed_wire_1",
+    "Triclobs_images__barbed_wire_2",
+    "Triclobs_images__jeep_in_smoke"
+  ],
+  "temporal_rows": 5544,
+  "temporal_summary_rows": 252,
+  "temporal_sequence_counts": {
+    "Duine_sequence": 630,
+    "Nato_camp_sequence": 1008,
+    "Tree_sequence": 462,
+    "Fire_sequence_part_1": 840,
+    "Fire_sequence_part_2": 378,
+    "Fire_sequence_part_3": 2226
+  },
+  "temporal_offset_values": [
+    -4,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    4
+  ],
+  "zero_offset_unique_per_reference_frame": true,
+  "time_unit": "frame index only; no fps/timestamp evidence",
+  "noise_archive_sha256": "7aa2ae534a36d71698a0c88f2cce17fc4b595521959fa4bf053469d817f32190",
+  "notes": [
+    "APC view records from the first old CSV were not migrated because repeated leaf IDs lack paths/hashes; those six pairs were rerun with stable IDs.",
+    "FEL uses grayscale VIS/thermal. DHV VIS uses the R channel per bundled README; DHV RAD is RGB with equal channel values and is reduced to one channel.",
+    "Offsets are IR frame index minus VIS frame index; negative means earlier IR, positive means later IR. Frame rate and time stamps are unavailable.",
+    "Row-level temporal results retain each reference frame; summaries average over correlated frames within sequence and must not be treated as independent-sequence significance tests."
+  ]
+}

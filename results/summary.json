@@ -1,0 +1,506 @@
+[
+  {
+    "scenario": "clean",
+    "method": "VIS",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 1.0,
+    "seconds": 0.00047910000042368967
+  },
+  {
+    "scenario": "clean",
+    "method": "IR",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.012773477241723423,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 1.0,
+    "seconds": 0.00046383333271175314
+  },
+  {
+    "scenario": "clean",
+    "method": "Mean",
+    "source_ssim": 0.6733596717352466,
+    "edge_mae": 0.014871821710809361,
+    "entropy": 6.455457743169599,
+    "stability_ssim": 1.0,
+    "seconds": 0.0023179999989224598
+  },
+  {
+    "scenario": "clean",
+    "method": "Pyramid",
+    "source_ssim": 0.6176360915411767,
+    "edge_mae": 0.0067219764695238505,
+    "entropy": 6.758873641954494,
+    "stability_ssim": 1.0,
+    "seconds": 0.02240956666598019
+  },
+  {
+    "scenario": "clean",
+    "method": "Proposed",
+    "source_ssim": 0.6394142221088663,
+    "edge_mae": 0.01565302797079867,
+    "entropy": 6.636911203933117,
+    "stability_ssim": 1.0,
+    "seconds": 0.15465789999992316
+  },
+  {
+    "scenario": "clean",
+    "method": "NoReliability",
+    "source_ssim": 0.6390857868563938,
+    "edge_mae": 0.014680843645908813,
+    "entropy": 6.637996088417222,
+    "stability_ssim": 1.0,
+    "seconds": 0.14543533333198866
+  },
+  {
+    "scenario": "clean",
+    "method": "SingleScale",
+    "source_ssim": 0.6378213090041434,
+    "edge_mae": 0.015416771294358316,
+    "entropy": 6.628772739497279,
+    "stability_ssim": 1.0,
+    "seconds": 0.07445833333379899
+  },
+  {
+    "scenario": "noise05",
+    "method": "VIS",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 1.0,
+    "seconds": 0.0005082666664545994
+  },
+  {
+    "scenario": "noise05",
+    "method": "IR",
+    "source_ssim": 0.288231782228437,
+    "edge_mae": 0.016978301872412806,
+    "entropy": 7.25565818918943,
+    "stability_ssim": 0.4666552823740641,
+    "seconds": 0.0007880888887383561
+  },
+  {
+    "scenario": "noise05",
+    "method": "Mean",
+    "source_ssim": 0.532823367074465,
+    "edge_mae": 0.014083847679710604,
+    "entropy": 6.683037785157805,
+    "stability_ssim": 0.768887758228173,
+    "seconds": 0.0017058333331887198
+  },
+  {
+    "scenario": "noise05",
+    "method": "Pyramid",
+    "source_ssim": 0.37160306955625133,
+    "edge_mae": 0.016246180892853512,
+    "entropy": 6.931088479617202,
+    "stability_ssim": 0.5761362468882013,
+    "seconds": 0.022001922222342627
+  },
+  {
+    "scenario": "noise05",
+    "method": "Proposed",
+    "source_ssim": 0.6118529623627796,
+    "edge_mae": 0.014609040404409253,
+    "entropy": 6.642045874606634,
+    "stability_ssim": 0.9267348564655227,
+    "seconds": 0.1578642111113974
+  },
+  {
+    "scenario": "noise05",
+    "method": "NoReliability",
+    "source_ssim": 0.5780605242204458,
+    "edge_mae": 0.015081738629379416,
+    "entropy": 6.6623149391457375,
+    "stability_ssim": 0.8766079143852953,
+    "seconds": 0.148224177778401
+  },
+  {
+    "scenario": "noise05",
+    "method": "SingleScale",
+    "source_ssim": 0.6116201703828482,
+    "edge_mae": 0.014418190114898507,
+    "entropy": 6.636638918371009,
+    "stability_ssim": 0.9255843438632588,
+    "seconds": 0.0787780000003598
+  },
+  {
+    "scenario": "noise10",
+    "method": "VIS",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 1.0,
+    "seconds": 0.0005088444437812237
+  },
+  {
+    "scenario": "noise10",
+    "method": "IR",
+    "source_ssim": 0.13588693592639486,
+    "edge_mae": 0.034042387525201945,
+    "entropy": 7.45708158420025,
+    "stability_ssim": 0.22363583897888095,
+    "seconds": 0.0006495777775449421
+  },
+  {
+    "scenario": "noise10",
+    "method": "Mean",
+    "source_ssim": 0.3465039253778605,
+    "edge_mae": 0.017926636923813622,
+    "entropy": 6.846231438862678,
+    "stability_ssim": 0.4791767548323518,
+    "seconds": 0.0014569555557197116
+  },
+  {
+    "scenario": "noise10",
+    "method": "Pyramid",
+    "source_ssim": 0.17147763724024614,
+    "edge_mae": 0.033972696038397955,
+    "entropy": 7.246210186339538,
+    "stability_ssim": 0.26643839180884804,
+    "seconds": 0.018729588888769893
+  },
+  {
+    "scenario": "noise10",
+    "method": "Proposed",
+    "source_ssim": 0.5581396152630457,
+    "edge_mae": 0.015327355087606942,
+    "entropy": 6.660488090906644,
+    "stability_ssim": 0.8239322614941087,
+    "seconds": 0.129899200000687
+  },
+  {
+    "scenario": "noise10",
+    "method": "NoReliability",
+    "source_ssim": 0.40802708783842806,
+    "edge_mae": 0.01763562960583978,
+    "entropy": 6.765101601641155,
+    "stability_ssim": 0.5914859999624016,
+    "seconds": 0.12679723333227835
+  },
+  {
+    "scenario": "noise10",
+    "method": "SingleScale",
+    "source_ssim": 0.5590775258379975,
+    "edge_mae": 0.015226228904848696,
+    "entropy": 6.657372255821328,
+    "stability_ssim": 0.8255469248938531,
+    "seconds": 0.06391922222206227
+  },
+  {
+    "scenario": "shift4",
+    "method": "VIS",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 1.0,
+    "seconds": 0.0003415000004072984
+  },
+  {
+    "scenario": "shift4",
+    "method": "IR",
+    "source_ssim": 0.42417780556552903,
+    "edge_mae": 0.020770188791600787,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 0.6311884984891653,
+    "seconds": 0.00042736666728160344
+  },
+  {
+    "scenario": "shift4",
+    "method": "Mean",
+    "source_ssim": 0.5847772085983184,
+    "edge_mae": 0.017256422264165416,
+    "entropy": 6.460915626050148,
+    "stability_ssim": 0.8581737848374517,
+    "seconds": 0.0018119000002722412
+  },
+  {
+    "scenario": "shift4",
+    "method": "Pyramid",
+    "source_ssim": 0.5397639624503802,
+    "edge_mae": 0.011025318934819277,
+    "entropy": 6.761264886951431,
+    "stability_ssim": 0.8252219061447202,
+    "seconds": 0.018916466667481775
+  },
+  {
+    "scenario": "shift4",
+    "method": "Proposed",
+    "source_ssim": 0.5412040007803071,
+    "edge_mae": 0.01876334956148266,
+    "entropy": 6.642210485127701,
+    "stability_ssim": 0.8099478702020155,
+    "seconds": 0.12742660000003525
+  },
+  {
+    "scenario": "shift4",
+    "method": "NoReliability",
+    "source_ssim": 0.5597948166244078,
+    "edge_mae": 0.017596259630014575,
+    "entropy": 6.642718041196809,
+    "stability_ssim": 0.8485524787609114,
+    "seconds": 0.12253823333473217
+  },
+  {
+    "scenario": "shift4",
+    "method": "SingleScale",
+    "source_ssim": 0.5403395341562923,
+    "edge_mae": 0.018545473499865166,
+    "entropy": 6.633422052583664,
+    "stability_ssim": 0.8076285843126941,
+    "seconds": 0.061915933333996996
+  },
+  {
+    "scenario": "shift8",
+    "method": "VIS",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 1.0,
+    "seconds": 0.0003898999978749392
+  },
+  {
+    "scenario": "shift8",
+    "method": "IR",
+    "source_ssim": 0.3986917602578684,
+    "edge_mae": 0.021397422545624642,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 0.5783539358694872,
+    "seconds": 0.0010771666675282177
+  },
+  {
+    "scenario": "shift8",
+    "method": "Mean",
+    "source_ssim": 0.570580443220832,
+    "edge_mae": 0.01744304777519928,
+    "entropy": 6.463997452748945,
+    "stability_ssim": 0.8248461481875483,
+    "seconds": 0.001584399998440252
+  },
+  {
+    "scenario": "shift8",
+    "method": "Pyramid",
+    "source_ssim": 0.5288882312755039,
+    "edge_mae": 0.011482048732353993,
+    "entropy": 6.7625137432110956,
+    "stability_ssim": 0.8028144645741174,
+    "seconds": 0.019122700000783272
+  },
+  {
+    "scenario": "shift8",
+    "method": "Proposed",
+    "source_ssim": 0.5260772271107927,
+    "edge_mae": 0.019114535065775175,
+    "entropy": 6.644812954185498,
+    "stability_ssim": 0.7722207418540284,
+    "seconds": 0.1291754666660078
+  },
+  {
+    "scenario": "shift8",
+    "method": "NoReliability",
+    "source_ssim": 0.543810480651339,
+    "edge_mae": 0.017927394467892346,
+    "entropy": 6.645144564878902,
+    "stability_ssim": 0.8092555678037622,
+    "seconds": 0.12132026666586171
+  },
+  {
+    "scenario": "shift8",
+    "method": "SingleScale",
+    "source_ssim": 0.5267392661174553,
+    "edge_mae": 0.018915311688991916,
+    "entropy": 6.636564035006409,
+    "stability_ssim": 0.7762141724141519,
+    "seconds": 0.0638290000000173
+  },
+  {
+    "scenario": "occlusion",
+    "method": "VIS",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 1.0,
+    "seconds": 0.00036456666445398395
+  },
+  {
+    "scenario": "occlusion",
+    "method": "IR",
+    "source_ssim": 0.4795602385826457,
+    "edge_mae": 0.017871585868369514,
+    "entropy": 5.992997497074943,
+    "stability_ssim": 0.7886562864556828,
+    "seconds": 0.00038553333312544663
+  },
+  {
+    "scenario": "occlusion",
+    "method": "Mean",
+    "source_ssim": 0.6196853873152888,
+    "edge_mae": 0.016196651945041492,
+    "entropy": 6.752974355716944,
+    "stability_ssim": 0.8970050993309968,
+    "seconds": 0.0014493000004828598
+  },
+  {
+    "scenario": "occlusion",
+    "method": "Pyramid",
+    "source_ssim": 0.5741176609855435,
+    "edge_mae": 0.008439058136080606,
+    "entropy": 7.1033464481213455,
+    "stability_ssim": 0.8929509780067327,
+    "seconds": 0.021767166667511145
+  },
+  {
+    "scenario": "occlusion",
+    "method": "Proposed",
+    "source_ssim": 0.5867160279247282,
+    "edge_mae": 0.016689087816940867,
+    "entropy": 6.977841940311007,
+    "stability_ssim": 0.8824566911945767,
+    "seconds": 0.1308845333320884
+  },
+  {
+    "scenario": "occlusion",
+    "method": "NoReliability",
+    "source_ssim": 0.5875262937045299,
+    "edge_mae": 0.01582145977067897,
+    "entropy": 6.977571023977863,
+    "stability_ssim": 0.889038388335682,
+    "seconds": 0.12142266666705837
+  },
+  {
+    "scenario": "occlusion",
+    "method": "SingleScale",
+    "source_ssim": 0.5860022372089907,
+    "edge_mae": 0.016391490537596903,
+    "entropy": 6.966177837190869,
+    "stability_ssim": 0.8828506904955375,
+    "seconds": 0.062237366666522576
+  },
+  {
+    "scenario": "missing_vis",
+    "method": "VIS",
+    "source_ssim": 0.012895040515841736,
+    "edge_mae": 0.030985382518362536,
+    "entropy": 0.0,
+    "stability_ssim": 0.0011362314865035552,
+    "seconds": 0.0005098999984814631
+  },
+  {
+    "scenario": "missing_vis",
+    "method": "IR",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.012773477241723423,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 1.0,
+    "seconds": 0.000761133333677814
+  },
+  {
+    "scenario": "missing_vis",
+    "method": "Mean",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.012773477241723423,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 0.6765070872042833,
+    "seconds": 0.000797433333597534
+  },
+  {
+    "scenario": "missing_vis",
+    "method": "Pyramid",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.012773477241723423,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 0.5118799940732811,
+    "seconds": 0.0009455666671177217
+  },
+  {
+    "scenario": "missing_vis",
+    "method": "Proposed",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.012773477241723423,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 0.7345309560020379,
+    "seconds": 0.0009304999997160243
+  },
+  {
+    "scenario": "missing_vis",
+    "method": "NoReliability",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.012773477241723423,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 0.6771911168033404,
+    "seconds": 0.0008871333326775736
+  },
+  {
+    "scenario": "missing_vis",
+    "method": "SingleScale",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.012773477241723423,
+    "entropy": 6.8821353917429064,
+    "stability_ssim": 0.7263311136086781,
+    "seconds": 0.0010567999997874722
+  },
+  {
+    "scenario": "missing_ir",
+    "method": "VIS",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 1.0,
+    "seconds": 0.0009159333336962542
+  },
+  {
+    "scenario": "missing_ir",
+    "method": "IR",
+    "source_ssim": 0.012895040515841736,
+    "edge_mae": 0.030985382518362536,
+    "entropy": 0.0,
+    "stability_ssim": 0.024653849545179917,
+    "seconds": 0.0007697333336788385
+  },
+  {
+    "scenario": "missing_ir",
+    "method": "Mean",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 0.6702122562662097,
+    "seconds": 0.0008753999997376619
+  },
+  {
+    "scenario": "missing_ir",
+    "method": "Pyramid",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 0.7233921890090724,
+    "seconds": 0.0008351666668507581
+  },
+  {
+    "scenario": "missing_ir",
+    "method": "Proposed",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 0.5442974882156948,
+    "seconds": 0.0007736666666460223
+  },
+  {
+    "scenario": "missing_ir",
+    "method": "NoReliability",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 0.6009804569094473,
+    "seconds": 0.0009350000000267755
+  },
+  {
+    "scenario": "missing_ir",
+    "method": "SingleScale",
+    "source_ssim": 0.6064249891424761,
+    "edge_mae": 0.007892165466203352,
+    "entropy": 6.652168157621993,
+    "stability_ssim": 0.5493115043996086,
+    "seconds": 0.0009253000013510851
+  }
+]

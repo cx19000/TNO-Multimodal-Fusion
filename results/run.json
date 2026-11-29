@@ -1,0 +1,52 @@
+{
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "rows": 252,
+  "scenes": 3,
+  "methods": [
+    "VIS",
+    "IR",
+    "Mean",
+    "Pyramid",
+    "Proposed",
+    "NoReliability",
+    "SingleScale"
+  ],
+  "scenarios": [
+    "clean",
+    "noise05",
+    "noise10",
+    "shift4",
+    "shift8",
+    "occlusion",
+    "missing_vis",
+    "missing_ir"
+  ],
+  "hashes": [
+    {
+      "file": "jeep_in_smoke/VIS_R.bmp",
+      "sha256": "b771f98af42efa504584ca46e03f4210fb9edefb4d156ce31b040fd0d365b212"
+    },
+    {
+      "file": "jeep_in_smoke/LWIR_B.bmp",
+      "sha256": "813eaeb29e381bd9b8f1f60644e1714fca763e7513bd4a01b90108eb2e0e20ed"
+    },
+    {
+      "file": "barbed_wire_1/R_Vis.tif",
+      "sha256": "690ef65be982bd003ae1b448629f3f07b07bdb63b2e3f33d7d1fe5e3a5ef3f03"
+    },
+    {
+      "file": "barbed_wire_1/B_LWIR.tif",
+      "sha256": "daf4bef71cdec84e6e01742034015bcc5de1394df287a03957d011acc7630100"
+    },
+    {
+      "file": "barbed_wire_2/a_VIS-MarnehNew_24RGB_1110.tif",
+      "sha256": "6bbf99a782215851dd99f53fdb73aed07618fb04be195bda504cdc02eacc5826"
+    },
+    {
+      "file": "barbed_wire_2/c_LWIR-MarnehNew_24RGB_1110.tif",
+      "sha256": "cf6ca4f18ddb10c191e2899e6fe5dd4f0eba2e3b287463dff890bf45b87605ef"
+    }
+  ]
+}

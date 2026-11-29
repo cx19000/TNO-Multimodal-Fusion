@@ -1,0 +1,53 @@
+{
+  "index": "data/dataset_index_pairid.csv",
+  "archive": "TNO_Image_Fusion_Dataset.zip",
+  "noise_csv": "results/robustness_symmetric_corrected/robustness_symmetric.csv",
+  "efficiency_csv": "results/stage4_efficiency_v1/efficiency.csv",
+  "reference_pair_id": "Triclobs_images__jeep_in_smoke",
+  "weight_visualization": "mean of the three per-scale VIS detail weights; not total source contribution",
+  "weight_cases": [
+    {
+      "case": "clean",
+      "pair_id": "Triclobs_images__jeep_in_smoke",
+      "seed": "not_used",
+      "sigma_normalized_0_1": 0.0,
+      "weight_mean": 0.4020972207212483,
+      "weight_median": 0.40025747840002407,
+      "weight_p10": 0.0643849573438121,
+      "weight_p90": 0.722171728160241,
+      "weight_min": 2.5365589132828163e-05,
+      "weight_max": 0.9999977649149302,
+      "diagnostic_vs_baseline_max_abs_difference": 0.0
+    },
+    {
+      "case": "IR",
+      "pair_id": "Triclobs_images__jeep_in_smoke",
+      "seed": 0,
+      "sigma_normalized_0_1": 0.1,
+      "weight_mean": 0.6639418391907412,
+      "weight_median": 0.7266905106889414,
+      "weight_p10": 0.30962447760608586,
+      "weight_p90": 0.8942861445592618,
+      "weight_min": 0.0014807008446118114,
+      "weight_max": 0.9982549123018319,
+      "diagnostic_vs_baseline_max_abs_difference": 0.0
+    },
+    {
+      "case": "VIS",
+      "pair_id": "Triclobs_images__jeep_in_smoke",
+      "seed": 0,
+      "sigma_normalized_0_1": 0.1,
+      "weight_mean": 0.24301066332806187,
+      "weight_median": 0.21231630924149375,
+      "weight_p10": 0.05570423875081572,
+      "weight_p90": 0.46459796669690573,
+      "weight_min": 0.00027637858773020026,
+      "weight_max": 0.9999902349617935,
+      "diagnostic_vs_baseline_max_abs_difference": 0.0
+    }
+  ],
+  "weight_computation_output_equivalence_tolerance": 1e-12,
+  "robustness_plot_scope": "static extension clusters only; repeated views grouped by scene cluster; equal cluster weighting",
+  "efficiency_quality_plot_scope": "two original 640x480 scenes shared with the efficiency benchmark; Ssrc proxy under IR sigma 0.10 versus per-scene median latency",
+  "weight_change_is_visualized_not_assumed_beneficial": true
+}
